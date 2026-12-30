@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fffaf4"><title>Dashboard · Saffron &amp; Co.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+<header class="topbar"><a class="brand" href="/"><span class="brand-mark">s<span>.</span></span><span>Saffron <em>&amp; Co.</em></span></a><nav class="nav"><a class="active" href="/">Overview</a><a href="/menu">Menu</a><a href="/orders">Orders</a></nav><a class="nav-cta" href="/order"><span>＋</span> New order</a><button class="mobile-menu" aria-label="Toggle navigation">☰</button></header>
+<main class="page-shell">
+  <section class="welcome"><div class="welcome-copy"><span class="eyebrow light">GOOD FOOD, GOOD MOOD</span><h1>Your food court,<br>at a glance.</h1><p>A little something delicious is always around the corner.</p><a class="button button-light" href="/menu">Explore the menu <span>↗</span></a></div><div class="welcome-art"><div class="sun-disc"></div><img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=900&q=85" alt="Freshly made burger with crisp lettuce"></div><div class="welcome-tag">Made fresh, served with a smile <span>✳</span></div></section>
+  <div class="section-heading stats-heading"><div><span class="eyebrow">YOUR SNAPSHOT</span><h2>Today at a glance</h2></div><span class="today-date" id="today-date"></span></div>
+  <section class="stats-grid" aria-label="Order statistics"><article class="stat-card"><div class="stat-top"><span>Total orders</span><span class="stat-icon icon-orange">▤</span></div><strong id="total-count">0</strong><small>All orders placed</small></article><article class="stat-card"><div class="stat-top"><span>Pending</span><span class="stat-icon icon-amber">◷</span></div><strong id="pending-count">0</strong><small>Waiting to be served</small></article><article class="stat-card"><div class="stat-top"><span>Completed</span><span class="stat-icon icon-green">✓</span></div><strong id="completed-count">0</strong><small>Freshly fulfilled</small></article></section>
+  <section class="section-heading action-heading"><div><span class="eyebrow">MAKE IT HAPPEN</span><h2>What are we doing today?</h2></div></section>
+  <section class="action-grid"><a class="action-card action-menu" href="/menu"><span class="action-index">01 / DISCOVER</span><span class="action-symbol">↗</span><h3>Explore the menu</h3><p>Find a new favourite or come back to a classic.</p><span class="action-link">See what’s cooking <b>→</b></span></a><a class="action-card action-order" href="/order"><span class="action-index">02 / ORDER</span><span class="action-symbol">＋</span><h3>Place an order</h3><p>Good things are just a few clicks away.</p><span class="action-link">Start your order <b>→</b></span></a><a class="action-card action-manage" href="/orders"><span class="action-index">03 / MANAGE</span><span class="action-symbol">☷</span><h3>Manage orders</h3><p>Keep an eye on what’s pending and done.</p><span class="action-link">View all orders <b>→</b></span></a></section>
+  <aside class="demo-note"><span>✳</span><div><strong>Connected to the C order core</strong><p>Flask API requests use the linked-list implementation from your existing project.c. The order list is held in memory while the server is running.</p></div></aside>
+</main><footer class="footer"><span>© 2026 Saffron &amp; Co. Food Court</span><span>Fresh bites · Good times</span></footer>
+<script src="{{ url_for('static', filename='js/script.js') }}"></script></body></html>
